@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exhaust Angeles</title><link rel="icon" href="/exhaust-angeles/assets/mark-BcNN_-2J.svg">  <script type="module" crossorigin src="/exhaust-angeles/assets/index-DOPdRdnN.js"></script>
-  <link rel="stylesheet" crossorigin href="/exhaust-angeles/assets/index-Dy5j3Axo.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exhaust Angeles</title><link rel="icon" href="/exhaust-angeles/assets/mark-BcNN_-2J.svg">  <script type="module" crossorigin src="/exhaust-angeles/assets/index-DhgeGIjF.js"></script>
+  <link rel="stylesheet" crossorigin href="/exhaust-angeles/assets/index-Dn1D30u7.css">
 </head>
 <body>
 <dialog id="title-screen" aria-labelledby="city-title">
@@ -164,6 +164,16 @@
 </section>
 <section id="radar" hidden aria-label="Minimap"><canvas id="radar-map" width="512" height="326"></canvas></section>
 <div id="guidance" hidden><b id="direction"></b><span id="remaining"></span></div>
+<div id="drone-feed" hidden aria-hidden="true">
+  <div class="feed-frame">
+    <span>CAM 05 <svg width="21" height="15" viewBox="0 0 21 15" fill="currentColor"><path d="M0 11h3v4H0zM6 8h3v7H6zM12 4h3v11h-3zM18 0h3v15h-3z"/></svg></span>
+    <span class="feed-rec">REC <time>00:00:00</time></span>
+    <svg class="feed-sight" width="96" height="72" viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M30 15H19v10m47-10h11v10M30 57H19V47m47 10h11V47M0 36h26m44 0h26M48 0v19m0 34v19M43 36h10m-5-5v10"/>
+    </svg>
+    <div class="feed-data"></div>
+  </div>
+</div>
 <section id="kit" hidden aria-label="Controls">
   <div id="status"><output id="station"></output><output id="speed"></output><output id="reward"></output></div>
   <b id="tool-name"></b>
