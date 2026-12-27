@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exhaust Angeles</title><link rel="icon" href="/exhaust-angeles/assets/mark-BcNN_-2J.svg">  <script type="module" crossorigin src="/exhaust-angeles/assets/index-Dw0AaSrb.js"></script>
+  <link rel="stylesheet" crossorigin href="/exhaust-angeles/assets/index-Dy5j3Axo.css">
+</head>
+<body>
+<dialog id="title-screen" aria-labelledby="city-title">
+  <div class="cover">
+    <div class="menu-scenes" aria-hidden="true">
+      <img src="/exhaust-angeles/assets/menu-chase-COxauu1i.webp" alt="" fetchpriority="high">
+      <img src="/exhaust-angeles/assets/menu-pier-CyOkVw8X.webp" alt="">
+      <img src="/exhaust-angeles/assets/menu-orbit-DdKIUrdp.webp" alt="">
+      <img src="/exhaust-angeles/assets/menu-end-CBJilQz7.webp" alt="">
+    </div>
+    <div class="menu-bar">
+      <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2028'%20fill='%23ff6026'%3e%3cpath%20d='M10%203h8L8%2025H0zm11%200h8L19%2025h-8zm11%200h8L30%2025h-8z'/%3e%3c/svg%3e" width="40" height="28" alt="">
+      Free roam
+      <button id="menu-sound" disabled aria-label="Mute game audio" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/>
+          <path class="audible" d="M16 9q3 3 0 6m3-9q6 6 0 12"/>
+          <path class="muted" d="m16 10 5 5m0-5-5 5"/>
+        </svg>
+        <span>Sound on</span>
+      </button>
+      <button id="fullscreen" aria-label="Toggle fullscreen" title="Toggle fullscreen" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+      </button>
+    </div>
+    <div id="title-actions">
+      <h2 id="city-title" tabindex="-1" autofocus><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20536%20240'%20fill='%23fff9eb'%20fill-rule='evenodd'%3e%3ctitle%3eExhaust%20Angeles%3c/title%3e%3cdefs%3e%3clinearGradient%20id='fire'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23ff8535'/%3e%3cstop%20offset='1'%20stop-color='%23ff421a'/%3e%3c/linearGradient%3e%3cpath%20id='E'%20d='M0%200H59V21H24V39H55V59H24V79H59V100H0Z'/%3e%3cpath%20id='X'%20d='M0%200H26L35%2030L45%200H70L50%2049L70%20100H43L34%2068L24%20100H0L19%2050Z'/%3e%3cpath%20id='H'%20d='M0%200H24V39H42V0H66V100H42V60H24V100H0Z'/%3e%3cpath%20id='A'%20d='M0%20100L16%200H57L73%20100H48L46%2082H26L24%20100ZM29%2062H43L36%2015Z'/%3e%3cpath%20id='U'%20d='M0%200H24V79H42V0H66V85L51%20100H15L0%2085Z'/%3e%3cpath%20id='S'%20d='M0%2015L15%200H65V21H24V36L65%2049V85L50%20100H0V79H41V64L0%2051Z'/%3e%3cpath%20id='T'%20d='M0%200H66V21H45V100H21V21H0Z'/%3e%3cpath%20id='N'%20d='M0%200H26L47%2056V0H69V100H43L22%2045V100H0Z'/%3e%3cpath%20id='G'%20d='M0%2015L15%200H66V21H24V79H43V60H34V41H66V85L51%20100H0Z'/%3e%3cpath%20id='L'%20d='M0%200H24V79H58V100H0Z'/%3e%3c/defs%3e%3cg%20transform='translate(36%2034)%20skewY(-3.8)%20skewX(-10)'%3e%3cuse%20href='%23E'/%3e%3cuse%20href='%23X'%20x='64'/%3e%3cuse%20href='%23H'%20x='139'/%3e%3cuse%20href='%23A'%20x='209'/%3e%3cuse%20href='%23U'%20x='286'/%3e%3cuse%20href='%23S'%20x='359'/%3e%3cuse%20href='%23T'%20x='430'/%3e%3cg%20transform='translate(0%20107)%20scale(1.012%201)'%20fill='url(%23fire)'%3e%3cuse%20href='%23A'/%3e%3cuse%20href='%23N'%20x='77'/%3e%3cuse%20href='%23G'%20x='153'/%3e%3cuse%20href='%23E'%20x='226'/%3e%3cuse%20href='%23L'%20x='292'/%3e%3cuse%20href='%23E'%20x='357'/%3e%3cuse%20href='%23S'%20x='423'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e" alt="Exhaust Angeles"></h2>
+      <div id="launch-pad">
+      <div id="session-mode" role="group" aria-label="Game mode">
+        <button id="solo" aria-pressed="true">Solo</button>
+        <button id="multi" aria-pressed="false">Multiplayer</button>
+      </div>
+      <div id="join-hint" hidden>Host with Host-LA.cmd or open a friend's LAN link. Pick the same starting location to meet.</div>
+      <label id="spawn-picker">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10C20 16 12 22 12 22S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+        <select id="spawn-point" aria-label="Starting location">
+          <optgroup label="On foot">
+            <option value="avenue">Grand Avenue</option>
+            <option value="sixth">Sixth Street Viaduct</option>
+            <option value="santa-monica-pier">Santa Monica Pier</option>
+            <option value="pacific-park">Pacific Park</option>
+            <option value="chinatown-east">Chinatown</option>
+            <option value="griffith-observatory">Griffith Observatory</option>
+            <option value="hollywood-sign">Hollywood Sign</option>
+          </optgroup>
+          <optgroup label="Metro platforms">
+            <option value="a-80420">A Line · Allen</option>
+            <option value="metro-80203">B Line · Hollywood</option>
+            <option value="metro-80311">C Line · Willowbrook</option>
+            <option value="metro-80230">D Line · Fairfax</option>
+            <option value="e-80139">E Line · Santa Monica</option>
+            <option value="metro-80708">K Line · MLK Jr.</option>
+          </optgroup>
+        </select>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </label>
+      <button class="menu-action" id="play-city" disabled aria-live="polite">Loading city…</button>
+      <button class="menu-action" id="how-to" aria-controls="key-guide">Controls
+        <svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="2"/><path d="M6 6h.1m4.5 0h.1m4.5 0h.1m4.5 0h.1M6 9.5h.1m4.5 0h.1m4.5 0h.1m4.5 0h.1M9 13h8"/></svg>
+      </button>
+      <div id="load-meter" aria-hidden="true"><i></i></div>
+      <div id="load-error" role="alert" hidden></div>
+      </div>
+    </div>
+    <div id="key-guide" hidden>
+      <h3 id="guide-title">Controls</h3>
+      <div id="guide-sections" role="group" aria-label="Control categories"></div>
+      <dl id="bindings"></dl>
+      <button class="menu-action" id="guide-back">Back</button>
+    </div>
+    <div class="coordinates">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      Los Angeles, CA <i></i><span>34°03′ N &nbsp; 118°15′ W</span>
+    </div>
+  </div>
+</dialog>
+<aside>
+  <header><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffbd57"/><path d="M5 24V13h4v7h3V9l3-3 3 3v11h2V11h5v9h2v4Z" fill="#172028"/></svg><div><h1>Exhaust Angeles</h1><small>Loading city…</small></div><button id="map" title="LA map (M)" aria-label="LA map"><svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></svg>M</button></header>
+  <div id="map-app">
+    <form id="search"><input type="text" aria-label="Place, address or intersection" placeholder="Place or address" autocomplete="off" spellcheck="false"><button disabled aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6"/></svg></button></form>
+    <div id="places"></div><output id="result" aria-live="polite"></output>
+    <div id="map-window">
+      <canvas id="street-map" width="600" height="476" aria-label="Drag to pan or tap to drop a pin"></canvas>
+      <div id="map-tools"><button id="map-more" aria-label="Zoom in">+</button><button id="map-less" aria-label="Zoom out">−</button><button id="map-center" aria-label="Fit map">◎</button></div>
+    </div>
+    <div id="browse-places">
+      <b>Explore Los Angeles</b>
+      <nav aria-label="Featured destinations"><button data-view="avenue">Downtown</button><button data-view="santa-monica-pier">Pier</button><button data-view="sixth">River</button></nav>
+      <select id="camera" aria-label="Browse destinations"><option value="" disabled hidden>Browse places</option></select>
+      <span class="pin-hint">Tap the map to drop a pin.</span>
+    </div>
+    <div id="directions" hidden>
+      <b id="destination-name"></b>
+      <div id="travel-modes"></div><output id="trip-summary"></output>
+      <div class="route-actions"><button id="start-route">Start route</button><button id="new-place">Clear pin</button><button id="end-route" hidden>End route</button></div>
+      <ol id="trip-steps"></ol>
+    </div>
+  </div>
+  <div id="environment">
+    <div id="weather-hero">
+      <div>Los Angeles</div>
+      <strong id="temperature"></strong>
+      <b id="conditions"></b>
+      <span id="extremes"></span>
+      <button id="units" aria-label="Change temperature units"></button>
+    </div>
+    <div class="glass">
+      <div class="weather-label">Conditions</div>
+      <select id="weather" aria-label="Weather" hidden><option value="clear">Clear</option><option value="cloudy">Overcast</option><option value="fog">Fog</option><option value="rain">Rain</option><option value="storm">Storm</option></select>
+      <div id="presets"></div>
+      <label id="strength" hidden>Intensity<input type="range" min="0" max="100" value="82" id="intensity"><output id="amount">82%</output></label>
+    </div>
+    <div class="glass">
+      <div class="time-row"><label class="weather-label" for="clock">Time of day</label><output id="clock-face" for="clock">15:00</output><label>Auto<input id="cycle" type="checkbox"></label></div>
+      <input id="clock" aria-label="Time of day" type="range" min="0" max="1439" value="900">
+    </div>
+    <div class="glass">
+      <div class="weather-label">Hourly forecast <span>Simulated</span></div>
+      <div id="hourly"></div>
+    </div>
+  </div>
+  <div id="sound-row" class="settings-group">
+    <div class="setting"><span id="speaker"></span>Silent Mode<button id="sound" title="Toggle sound (N)" aria-label="Silent Mode" aria-pressed="false">Mute</button></div>
+    <div class="setting"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="53"><output id="volume-level">53%</output></div>
+  </div>
+  <button id="photo" disabled><svg viewBox="0 0 24 24"><path d="M3 6h5l2-3h4l2 3h5v14H3z"/><circle cx="12" cy="13" r="4"/></svg>Photo mode <kbd>P</kbd></button>
+  <div id="graphics"></div>
+  <div id="map-credits">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://docs.overturemaps.org/attribution/">Overture</a> · USGS · LA Metro</div>
+</aside>
+<div id="thirds" hidden></div>
+<div id="session-hud" aria-hidden="true">
+  <span class="session-kicker"><i></i><span id="district">Los Angeles</span><b>·</b><time id="hud-time"></time></span>
+  <span id="session-place">City streets</span>
+    <span id="online" hidden></span>
+  <span id="next-station" hidden></span>
+</div>
+<div id="welcome" hidden><kbd>W A S D</kbd> Move <i></i> Click or drag to look <i></i> <kbd>Tab</kbd> Garage &amp; Maps</div>
+<section id="studio" aria-label="Photo mode" hidden>
+  <div id="cameraTools"></div>
+  <button id="shutter" aria-label="Save PNG">Enter</button>
+  <button id="photo-close" aria-label="Exit photo mode">×</button>
+  <output id="saved" role="status"></output>
+  <div id="cameraHint">WASD Move　 Q / E Height　 H Hide　 Esc Exit</div>
+</section>
+<div id="vehicle-tag" hidden></div>
+<div id="aim" aria-hidden="true"></div><output id="feedback" aria-live="polite"></output>
+<section id="atlas" hidden aria-label="Regional map">
+  <canvas id="map-overlay" aria-label="Drag to pan, scroll to zoom or click to plan a route"></canvas>
+  <div id="map-label"><strong>Los Angeles</strong><span id="atlas-hint">Click to plan a route</span></div>
+  <nav id="atlas-modes" aria-label="Map style">
+    <button id="atlas-street" aria-pressed="true">Streets</button>
+    <button id="atlas-aerial" aria-pressed="false">Aerial</button>
+  </nav>
+  <div id="map-actions">
+    <button id="atlas-in" aria-label="Zoom in">+</button>
+    <button id="atlas-out" aria-label="Zoom out">−</button>
+    <button id="atlas-center" title="Find my location" aria-label="Find my location"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg></button>
+    <button id="atlas-fit" title="Show whole city" aria-label="Show whole city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+  </div>
+  <button id="atlas-return">Return <kbd>M</kbd></button>
+</section>
+<section id="radar" hidden aria-label="Minimap"><canvas id="radar-map" width="512" height="326"></canvas></section>
+<div id="guidance" hidden><b id="direction"></b><span id="remaining"></span></div>
+<section id="kit" hidden aria-label="Controls">
+  <div id="status"><output id="station"></output><output id="speed"></output><output id="reward"></output></div>
+  <b id="tool-name"></b>
+  <dl id="controls"></dl>
+  <div id="next"></div>
+</section></body></html>

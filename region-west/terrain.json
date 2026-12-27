@@ -1,0 +1,20 @@
+{
+  "format": "float32-le-gzip",
+  "file": "elevation.f32.gz",
+  "columns": 101,
+  "rows": 301,
+  "step": 100,
+  "west": -25000,
+  "east": -15000,
+  "north": 15000,
+  "south": -15000,
+  "datumMetres": 85,
+  "rowOrder": "north-to-south",
+  "columnOrder": "west-to-east",
+  "heightUnits": "metres relative to datumMetres",
+  "source": "Mapzen / Tilezen Terrain Tiles, distributed through AWS Open Data",
+  "sourceUrl": "https://registry.opendata.aws/terrain-tiles/",
+  "attribution": "Terrain Tiles by Mapzen. United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.",
+  "sourceAttribution": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "processing": "Bilinear resampling of zoom 12 Terrarium tiles; blended to the existing DEM along the easternmost 500 metres. Seafloor clamped to -5 m AMSL."
+}
