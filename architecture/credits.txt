@@ -1,0 +1,40 @@
+LA building uses and storefronts
+
+© Overture Maps Foundation and its contributors, release 2026-12-16.0
+https://docs.overturemaps.org/attribution/
+
+This project filtered the Buildings, Base land_use and Places themes to
+the LA map. It projected and simplified geometry, matched it to existing
+footprints, combined building classes with land use and contained places,
+inferred some model categories and converted the results to lookup files.
+It also deduplicated and shortened selected public names, identified
+representative buildings and moved search endpoints to nearby sidewalks.
+Exterior designs, example layouts and inferred uses are interpretations.
+The source data can be incomplete or out of date.
+
+Building and land use data
+
+The derived spatial database is made available under the Open Database
+License 1.0. See licenses/ODbL-1.0.txt and
+https://opendatacommons.org/licenses/odbl/1-0/
+© OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+Includes contributions from Esri Community Maps contributors, Microsoft
+Global ML Building Footprints, Google Open Buildings (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/) and USGS 3DEP.
+
+Places
+
+Overture Places data includes contributions from Meta, Microsoft,
+BrightQuery, PinMeTo, RenderSEO, DAC, Birdeye, Uberall and OpenTravel
+Alliance under CDLA Permissive 2.0. See licenses/CDLA-Permissive-2.0.txt.
+AllThePlaces data is available under CC0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Includes Foursquare OS Places data, © 2024 Foursquare Labs, Inc.
+All rights reserved. Overture transformed the data to its schema on
+March 18, 2026. This project further changed the data as described above.
+See licenses/Apache-2.0.txt and the full licenses/Foursquare-NOTICE.txt.
+https://opensource.foursquare.com/places/
+
+Source terms apply to their respective data. The Blender components,
+procedural designs and viewer code are separate from the source database.
